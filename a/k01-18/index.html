@@ -13,7 +13,7 @@ details{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:
 <ul><li data-i="1" class="n"><div><p lang="ja">すみません、もう<ruby>一度<rt>いちど</rt></ruby>いいですか。</p><p class="zh">不好意思，可以再說一次嗎？</p></div></li><li data-i="2" class="n"><div><p lang="ja">「おひや」って<ruby>何<rt>なん</rt></ruby>ですか。</p><p class="zh">「おひや」是什麼？</p></div></li><li data-i="3" class="n"><div><p lang="ja"><ruby>30分<rt>さんじゅっぷん</rt></ruby><ruby>待<rt>ま</rt></ruby>つ、ということですか。</p><p class="zh">意思是要等三十分鐘嗎？</p></div></li><li data-i="4" class="n"><div><p lang="ja">すみません、<ruby>書<rt>か</rt></ruby>いてもらえますか。</p><p class="zh">不好意思，可以寫下來嗎？</p></div></li><li data-i="5" class="n"><div><p lang="ja">すみません、<ruby>今<rt>いま</rt></ruby><ruby>調<rt>しら</rt></ruby>べるので、ちょっと<ruby>待<rt>ま</rt></ruby>ってもらえますか。</p><p class="zh">不好意思，我現在查一下，可以等我一下嗎？</p></div></li></ul>
 <small>合成語音：AivisSpeech morioki　k01-18</small>
 <div class="bar"><div><input id="r" type="range" min="0" max="1000" value="0" aria-label="播放位置"><div class="k"><button id="b">上一句</button><button id="p">播放</button><button id="o" aria-pressed="false">重複這句</button><button id="x" aria-pressed="false">慢速 0.8</button></div></div></div>
-<audio id="a" preload="metadata" src="k01-18.mp3"></audio><script>const T=[[1,0.4,3.26],[2,6.12,7.92],[3,9.72,12.67],[4,15.62,18.36],[5,21.1,25.78]];
+<audio id="a" preload="metadata" src="k01-18.mp3"></audio><script>const T=[[1,0.4,3.26],[2,6.12,7.86],[3,9.6,12.55],[4,15.5,18.24],[5,20.98,25.66]];
 const a=document.getElementById('a'),$=i=>document.getElementById(i),E=[...document.querySelectorAll('[data-i]')],by={};E.forEach(e=>by[e.dataset.i]=e);
 let c=0,one=false,gap=true,slow=false,last=null;
 const at=t=>{let l=0,h=T.length-1;while(l<h){const m=l+h+1>>1;t>=T[m][1]-.03?l=m:h=m-1}return l};
